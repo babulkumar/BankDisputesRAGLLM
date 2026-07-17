@@ -1,0 +1,5 @@
+dispute_id,customer_id,transaction_id,date_filed,reason,outcome
+D0001,CUST005,TXN0876,2026-01-14,FRAUD_UNAUTHORIZED,approved_reversed
+D0002,CUST005,TXN0912,2026-03-02,FRAUD_UNAUTHORIZED,approved_reversed
+D0003,CUST002,TXN0733,2025-12-20,NOT_AS_DESCRIBED,denied
+D0004,CUST008,TXN0699,2025-11-05,GOODS_NOT_RECEIVED,approved_reversed

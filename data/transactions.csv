@@ -1,0 +1,14 @@
+transaction_id,customer_id,customer_name,date,merchant,category,amount,currency,card_last4,channel,status
+TXN1001,CUST001,Priya Sharma,2026-06-20,Amazon Marketplace,Retail,89.99,USD,4321,card_not_present,posted
+TXN1002,CUST001,Priya Sharma,2026-06-20,Amazon Marketplace,Retail,89.99,USD,4321,card_not_present,posted
+TXN1003,CUST002,Daniel Osei,2026-06-15,StreamFlix Inc,Subscription,15.99,USD,7788,card_not_present,posted
+TXN1004,CUST002,Daniel Osei,2026-07-15,StreamFlix Inc,Subscription,15.99,USD,7788,card_not_present,posted
+TXN1005,CUST003,Maria Gutierrez,2026-06-25,QuickCart Electronics,Retail,349.00,USD,1190,card_not_present,posted
+TXN1006,CUST004,James Whitfield,2026-07-01,Downtown ATM #452,Cash Withdrawal,200.00,USD,5567,atm,posted
+TXN1007,CUST005,Wei Chen,2026-06-10,Unknown Merchant XG7291,Retail,612.45,USD,3345,card_not_present,posted
+TXN1008,CUST005,Wei Chen,2026-06-10,Unknown Merchant XG7302,Retail,588.20,USD,3345,card_not_present,posted
+TXN1009,CUST006,Sarah Kim,2026-06-05,Bella Trattoria,Restaurant,64.00,USD,9021,card_present,posted
+TXN1010,CUST007,Ahmed Hassan,2026-06-28,CloudGym Membership,Subscription,29.99,USD,6650,card_not_present,posted
+TXN1011,CUST008,Emily Novak,2026-06-18,FreshFurnish Co,Retail,1250.00,USD,2214,card_not_present,posted
+TXN1012,CUST009,Robert Diaz,2026-06-22,GreenLeaf Grocers,Retail,142.30,USD,8843,card_present,posted
+TXN1013,CUST010,Lena Fischer,2026-06-08,TechRepair Pro,Services,220.00,USD,3399,card_not_present,posted
